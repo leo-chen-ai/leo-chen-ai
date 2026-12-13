@@ -30,11 +30,11 @@
     <text x="172" y="33" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="500">@leo-chen-ai</text>
 
     <!-- Role Headline -->
-    <text x="0" y="76" fill="#0D9468" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2">AI 应用 / Agent 工程师 · Go 后端开发</text>
+    <text x="0" y="76" fill="#0D9468" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2">FDE · AI Agent · Go 后端 · 全栈开发工程师</text>
 
     <!-- Tagline (2 crisp lines to avoid touching right card) -->
-    <text x="0" y="108" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400">开源组织 @corpdock-ai 发起人 · 专注企业级 AI Agent 工作台</text>
-    <text x="0" y="132" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400">擅长 Go 后端架构、容器隔离沙箱与飞书 / 钉钉 / 企微深度集成</text>
+    <text x="0" y="108" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400">专注企业级 AI Agent 应用落地、Go 后端架构与全栈工程实践</text>
+    <text x="0" y="132" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400">持续打磨容器隔离沙箱、企业知识库与飞书 / 钉钉 / 企微集成</text>
 
     <!-- Pills Row -->
     <g transform="translate(0, 158)">
@@ -42,13 +42,13 @@
       <circle cx="16" cy="16" r="3.5" fill="#0D9468"/>
       <text x="28" y="20.5" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500">Go · TypeScript · Kotlin</text>
 
-      <rect x="206" y="0" width="238" height="32" rx="16" fill="#FFFFFF" stroke="#E4E4E7"/>
+      <rect x="206" y="0" width="224" height="32" rx="16" fill="#FFFFFF" stroke="#E4E4E7"/>
       <circle cx="222" cy="16" r="3.5" fill="#0D9468"/>
-      <text x="234" y="20.5" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500">AI Agent · RAG · MCP · Sandbox</text>
+      <text x="234" y="20.5" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500">FDE · AI Agent · RAG · MCP</text>
 
-      <rect x="456" y="0" width="136" height="32" rx="16" fill="#FFFFFF" stroke="#E4E4E7"/>
-      <circle cx="472" cy="16" r="3.5" fill="#0D9468"/>
-      <text x="484" y="20.5" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500">Nanjing · 南京</text>
+      <rect x="442" y="0" width="136" height="32" rx="16" fill="#FFFFFF" stroke="#E4E4E7"/>
+      <circle cx="458" cy="16" r="3.5" fill="#0D9468"/>
+      <text x="470" y="20.5" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500">Nanjing · 南京</text>
     </g>
   </g>
 
@@ -57,7 +57,7 @@
     <rect x="0" y="0" width="358" height="192" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#E4E4E7" stroke-width="1.2"/>
     <rect x="0" y="0" width="4" height="192" rx="2" fill="url(#accentGrad)"/>
 
-    <text x="24" y="32" fill="#0D9468" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1">FLAGSHIP OPEN SOURCE</text>
+    <text x="24" y="32" fill="#0D9468" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1">OPEN SOURCE PROJECTS</text>
     <rect x="244" y="16" width="92" height="22" rx="11" fill="#ECFDF5" stroke="#A7F3D0"/>
     <text x="290" y="31" text-anchor="middle" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">@corpdock-ai</text>
 
