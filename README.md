@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Leo.chen — AI Agent & Go Backend Engineer, Creator of CorpDock" src="./assets/header-light.svg" width="100%">
+  <img alt="Leo.chen — FDE, AI Agent, Go Backend & Full-Stack Engineer" src="./assets/header-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -16,9 +16,9 @@
 
 ### About
 
-Hi, I'm **Leo.chen** — an **AI Application / Agent Engineer** & **Go Backend Developer** based in **Nanjing, China**, and the creator of **[corpdock-ai](https://github.com/corpdock-ai)**.
+Hi, I'm **Leo.chen** — an **FDE (Forward Deployed Engineer)**, **AI Agent**, **Go Backend & Full-Stack Engineer** based in **Nanjing, China**.
 
-专注企业级 **AI Agent 工作台、Go 后端架构、容器隔离沙箱与多端办公 IM 集成**，偏爱克制务实的工程设计、清晰的权限边界，以及单机即可落地的轻量私有化架构。
+专注企业级 **AI Agent 应用落地、Go 后端架构与全栈工程开发**，平时在 **[corpdock-ai](https://github.com/corpdock-ai)** 维护企业 AI 工作台、无障碍 IM 网关与认证备考等开源项目，偏爱克制务实的工程设计与轻量私有化架构。
 
 ### Open Source · `@corpdock-ai`
 
