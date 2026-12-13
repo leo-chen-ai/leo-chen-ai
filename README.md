@@ -43,7 +43,7 @@ Hi, I'm **Leo.chen** — an **AI Application / Agent Engineer** & **Go Backend D
       <ul>
         <li><b>原生零侵入架构</b>：基于 Android 官方 <code>AccessibilityService</code> 直读控件（无 Root / 无注入）+ Android 11+ 按需截屏，外置 JSON 控件规则支持热下发适配。</li>
         <li><b>高可靠自托管链路</b>：Go 多设备 WebSocket Hub + Token 鉴权，客户端采用单线程协程互斥队列与心跳保活，数据全程不经第三方云端。</li>
-        <li><b>即插即用 Agent 桥接</b>：兼容 WorkTool 协议，内置多模态桥接器直连 <b>CorpDock</b> 或任意 OpenAI 兼容接口。</li>
+        <li><b>即插即用 Agent 桥接</b>：提供标准 REST / Webhook 接口，内置多模态桥接器直连 <b>CorpDock</b> 或任意 OpenAI 兼容接口。</li>
       </ul>
     </td>
   </tr>
