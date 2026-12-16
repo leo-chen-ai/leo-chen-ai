@@ -22,7 +22,7 @@
 
 Hi, I'm **Leo.chen** — an **FDE (Forward Deployed Engineer)**, **AI Agent**, **Go Backend & Full-Stack Engineer** based in **Nanjing, China**.
 
-专注企业级 **AI Agent 应用落地、Go 后端架构与全栈工程开发**，平时在 **[corpdock-ai](https://github.com/corpdock-ai)** 维护企业 AI 工作台、无障碍 IM 网关与认证备考等开源项目，偏爱克制务实的工程设计与轻量私有化架构。
+专注企业级 **AI Agent 应用落地、Go 后端架构与全栈工程开发**。
 
 ### Open Source · `@corpdock-ai`
 
