@@ -6,10 +6,14 @@
 
 <p align="center">
   <samp>
+    <b>联系方式</b> · 微信 / 手机同号：<code>15852906247</code> ·
+    <a href="mailto:373471664@qq.com">373471664@qq.com</a>
+  </samp>
+  <br/>
+  <samp>
     <a href="https://github.com/corpdock-ai">@corpdock-ai</a> ·
     <a href="https://github.com/corpdock-ai/corpdock">CorpDock 企坞</a> ·
     <a href="https://github.com/corpdock-ai/dockbridge">DockBridge</a> ·
-    <a href="mailto:373471664@qq.com">373471664@qq.com</a> ·
     Nanjing, China
   </samp>
 </p>
@@ -58,6 +62,7 @@ Hi, I'm **Leo.chen** — an **FDE (Forward Deployed Engineer)**, **AI Agent**, *
 
 ### Contact
 
-- **Location**：南京（Nanjing, China）
+- **WeChat / Phone（微信/手机同号）**：`15852906247`
 - **Email**：[373471664@qq.com](mailto:373471664@qq.com)
+- **Location**：南京（Nanjing, China）
 - **Open Source**：[github.com/corpdock-ai](https://github.com/corpdock-ai)
