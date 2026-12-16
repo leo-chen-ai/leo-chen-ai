@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 272" width="1200" height="272" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 284" width="1200" height="284" fill="none">
   <defs>
-    <linearGradient id="bgLight" x1="0" y1="0" x2="1200" y2="272" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1200" y2="284" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
       <stop offset="68%" stop-color="#F8FAFC"/>
       <stop offset="100%" stop-color="#ECFDF5"/>
@@ -19,12 +19,12 @@
   </defs>
 
   <!-- Outer Card -->
-  <rect x="1" y="1" width="1198" height="270" rx="18" fill="url(#bgLight)" stroke="#E5E7EB" stroke-width="1.5"/>
-  <rect x="1" y="1" width="1198" height="270" rx="18" fill="url(#dotGridLight)"/>
-  <rect x="1" y="1" width="1198" height="270" rx="18" fill="url(#glowLight)"/>
+  <rect x="1" y="1" width="1198" height="282" rx="18" fill="url(#bgLight)" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="282" rx="18" fill="url(#dotGridLight)"/>
+  <rect x="1" y="1" width="1198" height="282" rx="18" fill="url(#glowLight)"/>
 
   <!-- Left Identity Block -->
-  <g transform="translate(52, 34)">
+  <g transform="translate(52, 32)">
     <!-- Name & Handle -->
     <text x="0" y="34" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8">Leo.chen</text>
     <text x="172" y="33" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="500">@leo-chen-ai</text>
@@ -33,10 +33,10 @@
     <text x="0" y="74" fill="#0D9468" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2">FDE · AI Agent · Go 后端 · 全栈开发工程师</text>
 
     <!-- Tagline -->
-    <text x="0" y="106" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400">专注企业级 AI Agent 应用落地、Go 后端架构与全栈工程实践</text>
+    <text x="0" y="104" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400">专注企业级 AI Agent 应用落地、Go 后端架构与全栈工程实践</text>
 
     <!-- Pills Row -->
-    <g transform="translate(0, 130)">
+    <g transform="translate(0, 126)">
       <rect x="0" y="0" width="194" height="32" rx="16" fill="#FFFFFF" stroke="#E4E4E7"/>
       <circle cx="16" cy="16" r="3.5" fill="#0D9468"/>
       <text x="28" y="20.5" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500">Go · TypeScript · Kotlin</text>
@@ -50,16 +50,34 @@
       <text x="470" y="20.5" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500">Nanjing · 南京</text>
     </g>
 
-    <!-- Contact Highlight Row -->
+    <!-- Prominent Contact Highlight Row -->
     <g transform="translate(0, 174)">
-      <rect x="0" y="0" width="310" height="34" rx="17" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2"/>
-      <circle cx="17" cy="17" r="4" fill="#0D9468"/>
-      <text x="30" y="21.5" fill="#047857" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600">联系方式 · 微信 / 手机同号：<tspan fill="#065F46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="0.4">15852906247</tspan></text>
+      <rect x="0" y="0" width="426" height="46" rx="23" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.6"/>
+
+      <!-- WeChat Icon Badge -->
+      <circle cx="25" cy="23" r="14" fill="#07C160"/>
+      <g transform="translate(15.5, 13.8) scale(0.78)">
+        <path d="M9.5 3.5C5.1 3.5 1.5 6.4 1.5 10c0 2 1.1 3.8 2.9 5l-.8 2.4 2.6-1.3c1 .3 2.1.5 3.3.5 4.4 0 8-2.9 8-6.6S13.9 3.5 9.5 3.5z" fill="#FFFFFF"/>
+        <circle cx="6.8" cy="9.2" r="1.05" fill="#07C160"/>
+        <circle cx="12.2" cy="9.2" r="1.05" fill="#07C160"/>
+        <path d="M16.2 10.2c-3.3 0-6 2.2-6 4.9s2.7 4.9 6 4.9c.9 0 1.7-.2 2.5-.5l2 .9-.6-1.8c1.3-.9 2.1-2.2 2.1-3.5 0-2.7-2.7-4.9-6-4.9z" fill="#FFFFFF" stroke="#07C160" stroke-width="1.1"/>
+        <circle cx="14.3" cy="14.7" r="0.85" fill="#07C160"/>
+        <circle cx="18.1" cy="14.7" r="0.85" fill="#07C160"/>
+      </g>
+
+      <!-- Phone Icon Badge -->
+      <circle cx="58" cy="23" r="14" fill="#0D9468"/>
+      <g transform="translate(50.2, 15.2) scale(0.65)">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Contact Copy -->
+      <text x="82" y="28.5" fill="#047857" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="600">联系方式 · 微信 / 手机同号：<tspan fill="#064E3B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18.5" font-weight="700" letter-spacing="0.5">15852906247</tspan></text>
     </g>
   </g>
 
   <!-- Right Flagship Showcase Card -->
-  <g transform="translate(790, 40)">
+  <g transform="translate(790, 46)">
     <rect x="0" y="0" width="358" height="192" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#E4E4E7" stroke-width="1.2"/>
     <rect x="0" y="0" width="4" height="192" rx="2" fill="url(#accentGrad)"/>
 

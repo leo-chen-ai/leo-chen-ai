@@ -4,12 +4,11 @@
   <img alt="Leo.chen — FDE, AI Agent, Go Backend & Full-Stack Engineer" src="./assets/header-light.svg" width="100%">
 </picture>
 
+<h3 align="center">
+  📱 联系方式 · 💬 微信 / 手机同号：<code>15852906247</code> · ✉️ <a href="mailto:373471664@qq.com">373471664@qq.com</a>
+</h3>
+
 <p align="center">
-  <samp>
-    <b>联系方式</b> · 微信 / 手机同号：<code>15852906247</code> ·
-    <a href="mailto:373471664@qq.com">373471664@qq.com</a>
-  </samp>
-  <br/>
   <samp>
     <a href="https://github.com/corpdock-ai">@corpdock-ai</a> ·
     <a href="https://github.com/corpdock-ai/corpdock">CorpDock 企坞</a> ·
