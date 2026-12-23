@@ -87,7 +87,7 @@ class Panel:
                 f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{width}" height="{height + gap}" viewBox="0 0 {width} {height + gap}" role="img">',
                 f"<title>{escape(title)}</title>",
                 f'<g transform="translate(0 {gap})">',
-                f'<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12" fill="{self.bg}" stroke="{self.line}"/>',
+                f'<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="9" fill="{self.bg}" stroke="{self.line}"/>',
                 *parts,
                 "</g></svg>",
                 "",
@@ -97,53 +97,40 @@ class Panel:
     def summary(self, count, repos):
         small = self.compact
         w = self.width
-        x = 18 if small else 27
-        baseline = 106 if small else 118
-        size = (49 if small else 66) - 6 * max(0, len(str(count)) - 3)
-        offset = x + int(size * len(f"{count:,}") * 0.63) + (10 if small else 16)
-        primary = "merged PR" if count == 1 else "merged PRs"
-        secondary = f"across {repos:,} " + (
-            "repository" if repos == 1 else "repositories"
+        x = 14 if small else 18
+        height = 48 if small else 52
+        cy = height // 2
+        primary = f"{count:,} merged PR{'s' if count != 1 else ''}"
+        unit = (
+            ("repo" if repos == 1 else "repos")
+            if small
+            else ("repository" if repos == 1 else "repositories")
         )
-        parts = [
-            icon(x, 14 if small else 17, 18 if small else 20, self.purple, MERGE),
-            label(
-                x + 26,
-                28 if small else 32,
-                "OPEN SOURCE CONTRIBUTIONS",
-                self.purple,
-                13 if small else 14,
-                700,
-                mono=True,
-            ),
-            label(
-                w - x - 19,
-                28 if small else 32,
-                "View all",
-                self.muted,
-                13 if small else 14,
-                500,
-                True,
-            ),
-            icon(w - x - 15, 16 if small else 19, 15, self.muted, ARROW),
-            f'<path d="M{x} {43 if small else 50}H{w - x}" stroke="{self.line}"/>',
-            label(x - 2, baseline, f"{count:,}", self.ink, size, 700),
-            label(
-                offset,
-                baseline - (21 if small else 26),
-                primary,
-                self.ink,
-                18 if small else 22,
-                650,
-            ),
-            label(offset, baseline - 1, secondary, self.muted, 14 if small else 16),
-        ]
-        # A decorative Git branch motif, independent of the statistics.
-        if not small or offset < 108:
-            scale = 0.43 if small else 1
-            left = w - x - round(294 * scale)
+        secondary = f"{repos:,} {unit}"
+        parts = [icon(x, cy - 9, 18, self.purple, MERGE)]
+        if not small:
+            parts.extend(
+                [
+                    label(
+                        x + 26, cy + 4, "OPEN SOURCE", self.purple, 13, 700, mono=True
+                    ),
+                    f'<path d="M149 15v22" stroke="{self.line}"/>',
+                ]
+            )
+        stat_x = x + 26 if small else 168
+        parts.extend(
+            [
+                (
+                    f'<text x="{stat_x}" y="{cy + 5}" font-family="{FONT}" font-size="{15 if small else 16}" font-weight="650" fill="{self.ink}">{primary}'
+                    f'<tspan font-size="14" font-weight="400" fill="{self.muted}">  ·  {secondary}</tspan></text>'
+                ),
+                label(w - x - 18, cy + 4.5, "View all", self.muted, 13, 500, True),
+                icon(w - x - 14, cy - 7, 14, self.muted, ARROW),
+            ]
+        )
+        if not small:
             parts.append(
-                f'<g transform="translate({left} {88 if small else 96}) scale({scale})" fill="none" stroke-linecap="round">'
+                f'<g transform="translate(556 {cy}) scale(.46)" fill="none" stroke-linecap="round">'
             )
             parts.append(f'<path d="M0 0H292" stroke="{self.rail}" stroke-width="3"/>')
             for start, y, length in [(12, -25, 84), (76, 25, 92), (144, -25, 97)]:
@@ -159,7 +146,7 @@ class Panel:
                     f'<circle cx="{at}" cy="0" r="5" fill="{self.purple if at in (96, 168, 241) else self.rail}" stroke="{self.bg}" stroke-width="1.5"/>'
                 )
             parts.append("</g>")
-        return self.svg(127 if small else 143, f"{count} {primary} {secondary}", parts)
+        return self.svg(height, f"{primary} across {secondary}", parts)
 
     def project(self, project, photo):
         small = self.compact
@@ -168,15 +155,15 @@ class Panel:
         number = max(project["prs"])[1]
         description = NOTES.get((name, number), project["titles"][number])
         x, y, size, tx, right = (
-            (16, 19, 38, 64, 373) if small else (27, 19, 46, 90, 793)
+            (14, 14, 32, 56, 376) if small else (18, 13, 32, 62, 802)
         )
-        height = 76 if small else 86
-        radius = 9 if small else 11
+        height = 60 if small else 58
+        radius = 7
         stars = f"{project['stars']:,}"
         merged = f"{count} PR" + ("s" if count != 1 else "")
         info = f"#{number} · {description}"
         title = f"{name} · {stars} stars · {merged} · {info}"
-        font_size = 16 if small else 20
+        font_size = 15 if small else 16
         parts = [
             f'<clipPath id="avatar"><rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{radius}"/></clipPath>',
             f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{radius}" fill="#fff"/>',
@@ -184,7 +171,7 @@ class Panel:
             f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{radius}" fill="none" stroke="{self.line}" stroke-opacity=".45"/>',
             label(
                 tx,
-                31 if small else 38,
+                25 if small else 24,
                 shorten(name, 25 if small else 47),
                 self.ink,
                 font_size,
@@ -192,44 +179,27 @@ class Panel:
             ),
             label(
                 tx,
-                54 if small else 63,
+                45 if small else 44,
                 shorten(info, 31 if small else 72),
                 self.muted,
-                13 if small else 15,
-            ),
-            icon(
-                right - len(stars) * (8 if small else 10) - (19 if small else 23),
-                18 if small else 22,
-                15 if small else 18,
-                "#d29922",
-                STAR,
-                "#f5bd45",
-            ),
-            label(
-                right,
-                31 if small else 37,
-                stars,
-                self.ink,
-                14 if small else 17,
-                600,
-                True,
-            ),
-            icon(
-                right - len(merged) * (7 if small else 8.5) - (18 if small else 22),
-                43 if small else 49,
-                14 if small else 16,
-                self.purple,
-                MERGE,
-            ),
-            label(
-                right,
-                55 if small else 62,
-                merged,
-                self.purple,
-                13 if small else 14,
-                600,
-                True,
-                True,
+                13,
             ),
         ]
-        return self.svg(height, title, parts, gap=8 if small else 10)
+        star_x, star_y = (right, 25) if small else (right - 106, 34)
+        pr_y = 45 if small else 34
+        parts.extend(
+            [
+                icon(
+                    star_x - len(stars) * 8 - 18,
+                    star_y - 13,
+                    15,
+                    "#d29922",
+                    STAR,
+                    "#f5bd45",
+                ),
+                label(star_x, star_y, stars, self.ink, 14, 600, True),
+                icon(right - len(merged) * 8 - 17, pr_y - 12, 14, self.purple, MERGE),
+                label(right, pr_y, merged, self.purple, 13, 600, True, True),
+            ]
+        )
+        return self.svg(height, title, parts, gap=4)
