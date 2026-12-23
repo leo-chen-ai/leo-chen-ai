@@ -25,7 +25,7 @@ Hi, I'm **Leo.chen** — an **FDE (Forward Deployed Engineer)**, **AI Agent**, *
 
 ### 社区贡献 · Open Source Contributions
 
-![5 个 PR 由其他维护者合并，已被 5 个项目采纳。共向 92 个开源项目提交 109 个 PR。](./assets/contributions.svg)
+![5 个 PR 由其他维护者合并，已被 5 个项目采纳。共向 94 个开源项目提交 111 个 PR。](./assets/contributions.svg)
 
 <sub>仅统计外部公开项目，合并数只计其他个人账号合并的 PR。　<a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Aleo-chen-ai+-user%3Aleo-chen-ai+-org%3Acorpdock-ai+-org%3AFelo-Inc+-org%3Asparticleinc+is%3Amerged">已合并记录</a> · <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Aleo-chen-ai+-user%3Aleo-chen-ai+-org%3Acorpdock-ai+-org%3AFelo-Inc+-org%3Asparticleinc">全部 PR</a></sub>
 
