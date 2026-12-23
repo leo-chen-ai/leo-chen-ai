@@ -27,22 +27,22 @@ Hi, I'm **Leo.chen** — an **FDE (Forward Deployed Engineer)**, **AI Agent**, *
 
 <p align="center">
 <a href="https://github.com/search?type=pullrequests&amp;q=author%3Aleo-chen-ai+is%3Apr+is%3Apublic+is%3Amerged+-user%3Aleo-chen-ai+-org%3Acorpdock-ai+-org%3Afelo-inc+-org%3Asparticleinc"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/summary-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/merged/summary-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/summary-dark.svg">
-  <img src="./assets/merged/summary-light.svg" width="100%" alt="5 merged PRs across 5 repositories">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/summary-359da4995fdb-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/merged/summary-359da4995fdb-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/summary-359da4995fdb-dark.svg">
+  <img src="./assets/merged/summary-359da4995fdb-light.svg" width="100%" alt="5 merged PRs across 5 repositories">
 </picture></a><br>
 <a href="https://github.com/StarTrail-org/LEANN/pull/596"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/StarTrail-org--LEANN-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/merged/StarTrail-org--LEANN-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/StarTrail-org--LEANN-dark.svg">
-  <img src="./assets/merged/StarTrail-org--LEANN-light.svg" width="100%" alt="StarTrail-org/LEANN · 13,878 stars · 1 merged PR">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/StarTrail-org--LEANN-0f3bcb241c2e-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/merged/StarTrail-org--LEANN-0f3bcb241c2e-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/StarTrail-org--LEANN-0f3bcb241c2e-dark.svg">
+  <img src="./assets/merged/StarTrail-org--LEANN-0f3bcb241c2e-light.svg" width="100%" alt="StarTrail-org/LEANN · 13,878 stars · 1 merged PR">
 </picture></a><br>
 <a href="https://github.com/QwenAudio/SenseVoice/pull/406"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/QwenAudio--SenseVoice-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/merged/QwenAudio--SenseVoice-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/QwenAudio--SenseVoice-dark.svg">
-  <img src="./assets/merged/QwenAudio--SenseVoice-light.svg" width="100%" alt="QwenAudio/SenseVoice · 9,982 stars · 1 merged PR">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/QwenAudio--SenseVoice-e28b778677f0-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/merged/QwenAudio--SenseVoice-e28b778677f0-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/QwenAudio--SenseVoice-e28b778677f0-dark.svg">
+  <img src="./assets/merged/QwenAudio--SenseVoice-e28b778677f0-light.svg" width="100%" alt="QwenAudio/SenseVoice · 9,982 stars · 1 merged PR">
 </picture></a>
 </p>
 

@@ -1,5 +1,6 @@
 """Update the merged PR count and highlight popular upstream projects."""
 
+import hashlib
 import json
 import re
 import subprocess
@@ -99,10 +100,17 @@ def render(projects, output=ASSETS):
     links = []
 
     def panel(slug, href, alt, draw):
+        variants = {}
         for compact in (False, True):
             for dark in (False, True):
-                key = f"{slug}-{'mobile-' if compact else ''}{'dark' if dark else 'light'}.svg"
-                assets[key] = draw(Panel(compact, dark))
+                key = f"{'mobile-' if compact else ''}{'dark' if dark else 'light'}.svg"
+                variants[key] = draw(Panel(compact, dark))
+
+        # GitHub caches raw images independently of the profile README.
+        version = hashlib.sha256("".join(variants.values()).encode()).hexdigest()[:12]
+        slug = f"{slug}-{version}"
+        for key, svg in variants.items():
+            assets[f"{slug}-{key}"] = svg
         src = f"./assets/merged/{slug}"
         links.append(f'''<a href="{escape(href)}"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{src}-mobile-dark.svg">
