@@ -27,22 +27,40 @@ Hi, I'm **Leo.chen** — an **FDE (Forward Deployed Engineer)**, **AI Agent**, *
 
 <p align="center">
 <a href="https://github.com/search?type=pullrequests&amp;q=author%3Aleo-chen-ai+is%3Apr+is%3Apublic+is%3Amerged+-user%3Aleo-chen-ai+-org%3Acorpdock-ai+-org%3Afelo-inc+-org%3Asparticleinc"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/summary-359da4995fdb-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/merged/summary-359da4995fdb-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/summary-359da4995fdb-dark.svg">
-  <img src="./assets/merged/summary-359da4995fdb-light.svg" width="100%" alt="5 merged PRs across 5 repositories">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/summary-3e1fdce665e6-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/merged/summary-3e1fdce665e6-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/summary-3e1fdce665e6-dark.svg">
+  <img src="./assets/merged/summary-3e1fdce665e6-light.svg" width="100%" alt="25 merged PRs across 24 repositories">
+</picture></a><br>
+<a href="https://github.com/HKUDS/RAG-Anything/pull/573"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/HKUDS--RAG-Anything-9de9604aef7b-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/merged/HKUDS--RAG-Anything-9de9604aef7b-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/HKUDS--RAG-Anything-9de9604aef7b-dark.svg">
+  <img src="./assets/merged/HKUDS--RAG-Anything-9de9604aef7b-light.svg" width="100%" alt="HKUDS/RAG-Anything · 25,813 stars · 1 merged PR">
+</picture></a><br>
+<a href="https://github.com/Unstructured-IO/unstructured/pulls?q=is%3Apr+is%3Amerged+author%3Aleo-chen-ai"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/Unstructured-IO--unstructured-df1cf936d371-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/merged/Unstructured-IO--unstructured-df1cf936d371-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/Unstructured-IO--unstructured-df1cf936d371-dark.svg">
+  <img src="./assets/merged/Unstructured-IO--unstructured-df1cf936d371-light.svg" width="100%" alt="Unstructured-IO/unstructured · 16,018 stars · 2 merged PRs">
 </picture></a><br>
 <a href="https://github.com/StarTrail-org/LEANN/pull/596"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/StarTrail-org--LEANN-0f3bcb241c2e-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/merged/StarTrail-org--LEANN-0f3bcb241c2e-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/StarTrail-org--LEANN-0f3bcb241c2e-dark.svg">
-  <img src="./assets/merged/StarTrail-org--LEANN-0f3bcb241c2e-light.svg" width="100%" alt="StarTrail-org/LEANN · 13,878 stars · 1 merged PR">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/StarTrail-org--LEANN-8423c9325824-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/merged/StarTrail-org--LEANN-8423c9325824-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/StarTrail-org--LEANN-8423c9325824-dark.svg">
+  <img src="./assets/merged/StarTrail-org--LEANN-8423c9325824-light.svg" width="100%" alt="StarTrail-org/LEANN · 13,880 stars · 1 merged PR">
 </picture></a><br>
 <a href="https://github.com/QwenAudio/SenseVoice/pull/406"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/QwenAudio--SenseVoice-e28b778677f0-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/merged/QwenAudio--SenseVoice-e28b778677f0-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/QwenAudio--SenseVoice-e28b778677f0-dark.svg">
-  <img src="./assets/merged/QwenAudio--SenseVoice-e28b778677f0-light.svg" width="100%" alt="QwenAudio/SenseVoice · 9,982 stars · 1 merged PR">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/QwenAudio--SenseVoice-c6972ae79c86-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/merged/QwenAudio--SenseVoice-c6972ae79c86-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/QwenAudio--SenseVoice-c6972ae79c86-dark.svg">
+  <img src="./assets/merged/QwenAudio--SenseVoice-c6972ae79c86-light.svg" width="100%" alt="QwenAudio/SenseVoice · 9,988 stars · 1 merged PR">
+</picture></a><br>
+<a href="https://github.com/OpenDCAI/DataFlow/pull/620"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/OpenDCAI--DataFlow-eec509895c66-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/merged/OpenDCAI--DataFlow-eec509895c66-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/OpenDCAI--DataFlow-eec509895c66-dark.svg">
+  <img src="./assets/merged/OpenDCAI--DataFlow-eec509895c66-light.svg" width="100%" alt="OpenDCAI/DataFlow · 8,678 stars · 1 merged PR">
 </picture></a>
 </p>
 
