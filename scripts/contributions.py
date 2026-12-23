@@ -3,8 +3,11 @@
 import json
 import re
 import subprocess
+from html import escape
 from pathlib import Path
 from urllib.parse import quote_plus
+
+from profile_art import ASSETS, Panel, avatar
 
 README = Path(__file__).resolve().parents[1] / "README.md"
 ACCOUNT = "leo-chen-ai"
@@ -20,9 +23,9 @@ query($login: String!, $endCursor: String) {
       totalCount
       pageInfo {hasNextPage endCursor}
       nodes {
-        id number mergedAt
+        id number mergedAt title
         mergedBy {login __typename}
-        repository {id visibility nameWithOwner stargazerCount owner {login}}
+        repository {id visibility nameWithOwner stargazerCount owner {login avatarUrl(size: 100)}}
       }
     }
   }
@@ -58,8 +61,16 @@ def collect(pages):
             if not re.fullmatch(r"[\w.-]+/[\w.-]+", name):
                 raise ValueError("Unexpected repository name")
             project = projects.setdefault(
-                repo["id"], {"name": name, "stars": repo["stargazerCount"], "prs": []}
+                repo["id"],
+                {
+                    "name": name,
+                    "stars": repo["stargazerCount"],
+                    "prs": [],
+                    "avatar_url": repo["owner"]["avatarUrl"],
+                    "titles": {},
+                },
             )
+            project["titles"][int(pr["number"])] = pr["title"]
             project["prs"].append((pr["mergedAt"], int(pr["number"])))
     if (
         not pages
@@ -71,7 +82,7 @@ def collect(pages):
     return sorted(projects.values(), key=lambda p: (-p["stars"], p["name"].lower()))
 
 
-def section(projects):
+def render(projects, output=ASSETS):
     total = sum(len(project["prs"]) for project in projects)
     filters = [
         f"author:{ACCOUNT}",
@@ -84,28 +95,53 @@ def section(projects):
     url = "https://github.com/search?type=pullrequests&q=" + quote_plus(
         " ".join(filters)
     )
-    heading = f"### Open Source Contributions · [{total} merged PR{'s' if total != 1 else ''}]({url})"
+    assets = {}
+    links = []
+
+    def panel(slug, href, alt, draw):
+        for compact in (False, True):
+            for dark in (False, True):
+                key = f"{slug}-{'mobile-' if compact else ''}{'dark' if dark else 'light'}.svg"
+                assets[key] = draw(Panel(compact, dark))
+        src = f"./assets/merged/{slug}"
+        links.append(f'''<a href="{escape(href)}"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{src}-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="{src}-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="{src}-dark.svg">
+  <img src="{src}-light.svg" width="100%" alt="{escape(alt)}">
+</picture></a>''')
+
+    panel(
+        "summary",
+        url,
+        f"{total} merged PRs across {len(projects)} repositories",
+        lambda card: card.summary(total, len(projects)),
+    )
     highlights = [p for p in projects if p["stars"] >= MIN_STARS][:MAX_PROJECTS]
-    if not highlights:
-        return heading
-    lines = [
-        heading,
-        "",
-        "| Selected projects | Stars | Merged PRs |",
-        "| --- | ---: | --- |",
-    ]
     for project in highlights:
         repo = project["name"]
+        prs = project["prs"]
         base = f"https://github.com/{repo}"
-        prs = sorted(project["prs"], reverse=True)
-        links = [f"[#{n}]({base}/pull/{n})" for _, n in prs[:3]]
-        if len(prs) > 3:
-            query = quote_plus(f"is:pr is:merged author:{ACCOUNT}")
-            links.append(f"[+{len(prs) - 3}]({base}/pulls?q={query})")
-        lines.append(
-            f"| [{repo}]({base}) | ⭐ {project['stars']:,} | {' · '.join(links)} |"
+        if len(prs) == 1:
+            link = f"{base}/pull/{prs[0][1]}"
+        else:
+            link = base + "/pulls?q=" + quote_plus(f"is:pr is:merged author:{ACCOUNT}")
+        photo = avatar(project["avatar_url"])
+        alt = f"{repo} · {project['stars']:,} stars · {len(prs)} merged PR{'s' if len(prs) != 1 else ''}"
+        panel(
+            repo.replace("/", "--"),
+            link,
+            alt,
+            lambda card, p=project, image=photo: card.project(p, image),
         )
-    return "\n".join(lines)
+
+    output.mkdir(exist_ok=True, parents=True)
+    for key, svg in assets.items():
+        (output / key).write_text(svg)
+    for old in output.glob("*.svg"):
+        if old.name not in assets:
+            old.unlink()
+    return '<p align="center">\n' + "<br>\n".join(links) + "\n</p>"
 
 
 def update(markdown, content):
@@ -130,6 +166,6 @@ if __name__ == "__main__":
             f"query={QUERY}",
         ]
     )
-    content = section(collect(json.loads(payload)))
+    content = render(collect(json.loads(payload)))
     README.write_text(update(README.read_text(), content))
     print(content)

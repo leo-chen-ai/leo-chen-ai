@@ -25,12 +25,26 @@ Hi, I'm **Leo.chen** — an **FDE (Forward Deployed Engineer)**, **AI Agent**, *
 
 <!-- contributions:start -->
 
-### Open Source Contributions · [5 merged PRs](https://github.com/search?type=pullrequests&q=author%3Aleo-chen-ai+is%3Apr+is%3Apublic+is%3Amerged+-user%3Aleo-chen-ai+-org%3Acorpdock-ai+-org%3Afelo-inc+-org%3Asparticleinc)
-
-| Selected projects | Stars | Merged PRs |
-| --- | ---: | --- |
-| [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) | ⭐ 13,878 | [#596](https://github.com/StarTrail-org/LEANN/pull/596) |
-| [QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice) | ⭐ 9,982 | [#406](https://github.com/QwenAudio/SenseVoice/pull/406) |
+<p align="center">
+<a href="https://github.com/search?type=pullrequests&amp;q=author%3Aleo-chen-ai+is%3Apr+is%3Apublic+is%3Amerged+-user%3Aleo-chen-ai+-org%3Acorpdock-ai+-org%3Afelo-inc+-org%3Asparticleinc"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/summary-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/merged/summary-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/summary-dark.svg">
+  <img src="./assets/merged/summary-light.svg" width="100%" alt="5 merged PRs across 5 repositories">
+</picture></a><br>
+<a href="https://github.com/StarTrail-org/LEANN/pull/596"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/StarTrail-org--LEANN-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/merged/StarTrail-org--LEANN-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/StarTrail-org--LEANN-dark.svg">
+  <img src="./assets/merged/StarTrail-org--LEANN-light.svg" width="100%" alt="StarTrail-org/LEANN · 13,878 stars · 1 merged PR">
+</picture></a><br>
+<a href="https://github.com/QwenAudio/SenseVoice/pull/406"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/merged/QwenAudio--SenseVoice-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/merged/QwenAudio--SenseVoice-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged/QwenAudio--SenseVoice-dark.svg">
+  <img src="./assets/merged/QwenAudio--SenseVoice-light.svg" width="100%" alt="QwenAudio/SenseVoice · 9,982 stars · 1 merged PR">
+</picture></a>
+</p>
 
 <!-- contributions:end -->
 
