@@ -17,13 +17,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Count public contributions
+      - name: Collect merged pull requests
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/contributions.py
-      - name: Publish changed numbers
+      - name: Publish updated contributions
         run: |
-          git add -- README.md assets/contributions.svg
+          git add -- README.md
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

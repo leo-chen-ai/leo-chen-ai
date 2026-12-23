@@ -1,23 +1,28 @@
-"""Refresh the public community contribution card from GitHub's PR records."""
+"""Update the merged PR count and highlight popular upstream projects."""
 
 import json
 import re
 import subprocess
 from pathlib import Path
+from urllib.parse import quote_plus
 
-ROOT = Path(__file__).resolve().parents[1]
+README = Path(__file__).resolve().parents[1] / "README.md"
 ACCOUNT = "leo-chen-ai"
-EXCLUDED = {ACCOUNT, "corpdock-ai", "felo-inc", "sparticleinc"}
+TEAM_ORGS = ("corpdock-ai", "felo-inc", "sparticleinc")
+MIN_STARS = 5_000
+MAX_PROJECTS = 5
+START = "<!-- contributions:start -->"
+END = "<!-- contributions:end -->"
 QUERY = """
 query($login: String!, $endCursor: String) {
   user(login: $login) {
-    pullRequests(first: 100, after: $endCursor, orderBy: {field: CREATED_AT, direction: ASC}) {
+    pullRequests(first: 100, states: MERGED, after: $endCursor, orderBy: {field: CREATED_AT, direction: ASC}) {
       totalCount
       pageInfo {hasNextPage endCursor}
       nodes {
-        id state mergedAt
+        id number mergedAt
         mergedBy {login __typename}
-        repository {id visibility owner {login}}
+        repository {id visibility nameWithOwner stargazerCount owner {login}}
       }
     }
   }
@@ -25,81 +30,90 @@ query($login: String!, $endCursor: String) {
 """
 
 
-def counts(pages):
-    seen, projects, accepted = set(), set(), set()
-    merged = submitted = 0
+def collect(pages):
+    seen = set()
+    projects = {}
     for page in pages:
         if page.get("errors"):
-            raise ValueError("Incomplete GitHub response")
+            raise ValueError("Incomplete response from GitHub")
         connection = page["data"]["user"]["pullRequests"]
         for pr in connection["nodes"]:
             if pr["id"] in seen:
-                raise ValueError("Duplicate PR across pages")
+                raise ValueError("Repeated PR across pages")
             seen.add(pr["id"])
             repo = pr["repository"]
             if not repo or repo["visibility"] != "PUBLIC":
                 continue
-            if repo["owner"]["login"].lower() in EXCLUDED:
+            if repo["owner"]["login"].lower() in (ACCOUNT, *TEAM_ORGS):
                 continue
-            submitted += 1
-            projects.add(repo["id"])
             actor = pr["mergedBy"]
             if (
-                pr["state"] == "MERGED"
-                and pr["mergedAt"]
-                and actor
-                and actor["__typename"] == "User"
-                and actor["login"].lower() != ACCOUNT
+                not pr["mergedAt"]
+                or not actor
+                or actor["__typename"] != "User"
+                or actor["login"].lower() == ACCOUNT
             ):
-                merged += 1
-                accepted.add(repo["id"])
+                continue
+            name = repo["nameWithOwner"]
+            if not re.fullmatch(r"[\w.-]+/[\w.-]+", name):
+                raise ValueError("Unexpected repository name")
+            project = projects.setdefault(
+                repo["id"], {"name": name, "stars": repo["stargazerCount"], "prs": []}
+            )
+            project["prs"].append((pr["mergedAt"], int(pr["number"])))
     if (
         not pages
         or connection["pageInfo"]["hasNextPage"]
         or len(seen) != connection["totalCount"]
+        or not projects
     ):
-        raise ValueError("Missing PRs, keeping the previous card")
-    if not submitted:
-        raise ValueError("No public contributions returned")
-    return merged, len(accepted), len(projects), submitted
+        raise ValueError("Incomplete results, keeping the previous README")
+    return sorted(projects.values(), key=lambda p: (-p["stars"], p["name"].lower()))
 
 
-def replace_one(text, pattern, value):
-    result, n = re.subn(pattern, lambda _: value, text, flags=re.MULTILINE)
-    if n != 1:
-        raise ValueError(f"Expected one match for {pattern}, got {n}")
-    return result
-
-
-def refresh(stats):
-    merged, accepted, projects, submitted = stats
-    description = (
-        f"{merged} 个 PR 由其他维护者合并，已被 {accepted} 个项目采纳。"
-        f"共向 {projects} 个开源项目提交 {submitted} 个 PR。"
+def section(projects):
+    total = sum(len(project["prs"]) for project in projects)
+    filters = [
+        f"author:{ACCOUNT}",
+        "is:pr",
+        "is:public",
+        "is:merged",
+        f"-user:{ACCOUNT}",
+    ]
+    filters.extend(f"-org:{org}" for org in TEAM_ORGS)
+    url = "https://github.com/search?type=pullrequests&q=" + quote_plus(
+        " ".join(filters)
     )
-    asset = ROOT / "assets/contributions.svg"
-    readme = ROOT / "README.md"
-    svg = replace_one(
-        asset.read_text(),
-        r'<title id="title">[^<]*</title>',
-        f'<title id="title">{description}</title>',
-    )
-    for name, value in (
-        ("merged", merged),
-        ("projects", projects),
-        ("submitted", submitted),
-    ):
-        svg = replace_one(
-            svg, rf'id="{name}">[0-9]+</text>', f'id="{name}">{value}</text>'
+    heading = f"### Open Source Contributions · [{total} merged PR{'s' if total != 1 else ''}]({url})"
+    highlights = [p for p in projects if p["stars"] >= MIN_STARS][:MAX_PROJECTS]
+    if not highlights:
+        return heading
+    lines = [
+        heading,
+        "",
+        "| Selected projects | Stars | Merged PRs |",
+        "| --- | ---: | --- |",
+    ]
+    for project in highlights:
+        repo = project["name"]
+        base = f"https://github.com/{repo}"
+        prs = sorted(project["prs"], reverse=True)
+        links = [f"[#{n}]({base}/pull/{n})" for _, n in prs[:3]]
+        if len(prs) > 3:
+            query = quote_plus(f"is:pr is:merged author:{ACCOUNT}")
+            links.append(f"[+{len(prs) - 3}]({base}/pulls?q={query})")
+        lines.append(
+            f"| [{repo}]({base}) | ⭐ {project['stars']:,} | {' · '.join(links)} |"
         )
-    md = replace_one(
-        readme.read_text(),
-        r"^!\[[^\]]*\]\(\./assets/contributions\.svg\)$",
-        f"![{description}](./assets/contributions.svg)",
-    )
-    asset.write_text(svg)
-    readme.write_text(md)
-    print(description)
+    return "\n".join(lines)
+
+
+def update(markdown, content):
+    if markdown.count(START) != 1 or markdown.count(END) != 1:
+        raise ValueError("Expected a single contributions section")
+    prefix, rest = markdown.split(START)
+    _, suffix = rest.split(END)
+    return f"{prefix}{START}\n\n{content}\n\n{END}{suffix}"
 
 
 if __name__ == "__main__":
@@ -116,4 +130,6 @@ if __name__ == "__main__":
             f"query={QUERY}",
         ]
     )
-    refresh(counts(json.loads(payload)))
+    content = section(collect(json.loads(payload)))
+    README.write_text(update(README.read_text(), content))
+    print(content)

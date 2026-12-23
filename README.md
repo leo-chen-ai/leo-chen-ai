@@ -23,17 +23,16 @@ Hi, I'm **Leo.chen** — an **FDE (Forward Deployed Engineer)**, **AI Agent**, *
 
 专注企业级 **AI Agent 应用落地、Go 后端架构与全栈工程开发**。
 
-### 社区贡献 · Open Source Contributions
+<!-- contributions:start -->
 
-![5 个 PR 由其他维护者合并，已被 5 个项目采纳。共向 94 个开源项目提交 111 个 PR。](./assets/contributions.svg)
+### Open Source Contributions · [5 merged PRs](https://github.com/search?type=pullrequests&q=author%3Aleo-chen-ai+is%3Apr+is%3Apublic+is%3Amerged+-user%3Aleo-chen-ai+-org%3Acorpdock-ai+-org%3Afelo-inc+-org%3Asparticleinc)
 
-<sub>仅统计外部公开项目，合并数只计其他个人账号合并的 PR。　<a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Aleo-chen-ai+-user%3Aleo-chen-ai+-org%3Acorpdock-ai+-org%3AFelo-Inc+-org%3Asparticleinc+is%3Amerged">已合并记录</a> · <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Aleo-chen-ai+-user%3Aleo-chen-ai+-org%3Acorpdock-ai+-org%3AFelo-Inc+-org%3Asparticleinc">全部 PR</a></sub>
+| Selected projects | Stars | Merged PRs |
+| --- | ---: | --- |
+| [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) | ⭐ 13,878 | [#596](https://github.com/StarTrail-org/LEANN/pull/596) |
+| [QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice) | ⭐ 9,982 | [#406](https://github.com/QwenAudio/SenseVoice/pull/406) |
 
-**已合并的代表性修复**
-
-- [LEANN #596](https://github.com/StarTrail-org/LEANN/pull/596) · 让同一个重音词在不同 Unicode 编码下返回一致的检索结果。
-- [SenseVoice #406](https://github.com/QwenAudio/SenseVoice/pull/406) · 修复多语言语音转写时，标签之间的正文被误删的问题。
-- [Goose3 #239](https://github.com/goose3/goose3/pull/239) · 修复网页解析时漏掉嵌套在 JSON-LD 数组中的文章的问题。
+<!-- contributions:end -->
 
 ### Open Source · `@corpdock-ai`
 
