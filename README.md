@@ -81,13 +81,6 @@ Hi, I'm **Leo.chen** — an **FDE (Forward Deployed Engineer)**, **AI Agent**, *
 - **工具与审批**　支持 MCP、SKILL.md 和只读 SQL 接入，可配置执行前审批，代码和文件处理在隔离沙箱中运行。
 - **办公平台接入**　同一个后台接入飞书、钉钉、企业微信和 Web。
 
-### Tech Stack
-
-- **Backend & Systems**：Go（高并发服务 / WebSocket Hub / RBAC 与审批控制面）、PostgreSQL + `pgvector`、Redis、REST / Webhook
-- **AI & Agent Engineering**：AI Agent 编排、Hybrid RAG（父子分块 / 混合重排 / 原文溯源）、Tool Calling、`MCP`、断网容器沙箱、多模型路由
-- **Frontend & Client**：TypeScript、React 19、原生 Android Kotlin（`AccessibilityService` / Coroutines）
-- **Infra & DevOps**：Docker / Docker Compose、Linux、GitHub Actions CI、轻量私有化部署与运维审计
-
 ### Contact
 
 - **WeChat / Phone（微信/手机同号）**：`15852906247`
