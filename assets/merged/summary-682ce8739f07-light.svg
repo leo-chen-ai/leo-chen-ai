@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="52" viewBox="0 0 820 52" role="img">
-<title>25 merged PRs across 24 repositories</title>
+<title>36 个 PR 已合并 · 34 个项目</title>
 <g transform="translate(0 0)">
 <rect x=".5" y=".5" width="819" height="51" rx="9" fill="#ffffff" stroke="#d5dce5"/>
 <g transform="translate(18 17) scale(0.7500)" stroke="#7541cf" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 8v8M6 8c0 4 4 9 9 9"/></g>
-<text x="44" y="30" text-anchor="start" font-family="Menlo,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#7541cf">OPEN SOURCE</text>
+<text x="44" y="30" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#7541cf">上游贡献</text>
 <path d="M149 15v22" stroke="#d5dce5"/>
-<text x="168" y="31" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="650" fill="#1f2328">25 merged PRs<tspan font-size="14" font-weight="400" fill="#59636e">  ·  24 repositories</tspan></text>
-<text x="784" y="30.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="500" fill="#59636e">View all</text>
+<text x="168" y="31" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="650" fill="#1f2328">36 个 PR 已合并<tspan font-size="14" font-weight="400" fill="#59636e">  ·  34 个项目</tspan></text>
+<text x="784" y="30.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="500" fill="#59636e">查看全部</text>
 <g transform="translate(788 19) scale(0.5833)" stroke="#59636e" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></g>
 <g transform="translate(556 26) scale(.46)" fill="none" stroke-linecap="round">
 <path d="M0 0H292" stroke="#d8c8f6" stroke-width="3"/>

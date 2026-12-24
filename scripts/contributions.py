@@ -122,7 +122,7 @@ def render(projects, output=ASSETS):
     panel(
         "summary",
         url,
-        f"{total} merged PRs across {len(projects)} repositories",
+        f"{total:,} 个 PR 已合并 · {len(projects):,} 个项目",
         lambda card: card.summary(total, len(projects)),
     )
     highlights = [p for p in projects if p["stars"] >= MIN_STARS][:MAX_PROJECTS]

@@ -13,6 +13,11 @@ MERGE = '<circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="
 STAR = '<path d="m12 2 3.12 6.44L22 9.45l-5 4.9 1.2 6.95-6.2-3.28-6.2 3.28L7 14.35l-5-4.9 6.88-1.01Z"/>'
 ARROW = '<path d="M5 19 19 5M6 5h13v13"/>'
 NOTES = {
+    ("HKUDS/RAG-Anything", 573): "修复跨页表格的行序",
+    ("Unstructured-IO/unstructured", 4976): "保留 HTML 导出中的页码",
+    ("Unstructured-IO/unstructured", 4977): "保留表格分块结构",
+    ("OpenDCAI/DataFlow", 620): "修复 BLEU 分数计算选项",
+    ("zilliztech/memsearch", 979): "分块时跳过注释中的标题",
     ("StarTrail-org/LEANN", 596): "修复重音词检索误匹配",
     ("QwenAudio/SenseVoice", 406): "修复多语言转写丢字",
 }
@@ -100,20 +105,13 @@ class Panel:
         x = 14 if small else 18
         height = 48 if small else 52
         cy = height // 2
-        primary = f"{count:,} merged PR{'s' if count != 1 else ''}"
-        unit = (
-            ("repo" if repos == 1 else "repos")
-            if small
-            else ("repository" if repos == 1 else "repositories")
-        )
-        secondary = f"{repos:,} {unit}"
+        primary = f"{count:,} 个 PR 已合并"
+        secondary = f"{repos:,} 个项目"
         parts = [icon(x, cy - 9, 18, self.purple, MERGE)]
         if not small:
             parts.extend(
                 [
-                    label(
-                        x + 26, cy + 4, "OPEN SOURCE", self.purple, 13, 700, mono=True
-                    ),
+                    label(x + 26, cy + 4, "上游贡献", self.purple, 13, 700),
                     f'<path d="M149 15v22" stroke="{self.line}"/>',
                 ]
             )
@@ -124,7 +122,7 @@ class Panel:
                     f'<text x="{stat_x}" y="{cy + 5}" font-family="{FONT}" font-size="{15 if small else 16}" font-weight="650" fill="{self.ink}">{primary}'
                     f'<tspan font-size="14" font-weight="400" fill="{self.muted}">  ·  {secondary}</tspan></text>'
                 ),
-                label(w - x - 18, cy + 4.5, "View all", self.muted, 13, 500, True),
+                label(w - x - 18, cy + 4.5, "查看全部", self.muted, 13, 500, True),
                 icon(w - x - 14, cy - 7, 14, self.muted, ARROW),
             ]
         )
@@ -146,7 +144,7 @@ class Panel:
                     f'<circle cx="{at}" cy="0" r="5" fill="{self.purple if at in (96, 168, 241) else self.rail}" stroke="{self.bg}" stroke-width="1.5"/>'
                 )
             parts.append("</g>")
-        return self.svg(height, f"{primary} across {secondary}", parts)
+        return self.svg(height, f"{primary} · {secondary}", parts)
 
     def project(self, project, photo):
         small = self.compact
