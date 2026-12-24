@@ -69,14 +69,16 @@ Hi, I'm **Leo.chen** — an **FDE (Forward Deployed Engineer)**, **AI Agent**, *
 
 ### 我的开源项目
 
-**[CorpDock（企坞）](https://github.com/corpdock-ai/corpdock)**
+**[CorpDock（企坞）](https://github.com/corpdock-ai/corpdock)** [![GitHub Stars](https://img.shields.io/github/stars/corpdock-ai/corpdock?style=flat&label=Stars&logo=github&color=9a6700)](https://github.com/corpdock-ai/corpdock/stargazers)
 
 `Go` · `React 19` · `PostgreSQL + pgvector` · `Apache-2.0`
 
-面向中小企业的开源 AI 办公工作台，支持 Docker Compose 私有化部署。
+面向企业团队的开源 AI 办公工作台。管理员可以统一管理员工账号、部门权限和模型用量，支持 Docker Compose 私有化部署。
 
+- **账号与权限**　按角色分配权限，隔离各部门的知识库与凭据，员工离职时可统一停权。
+- **密钥与用量**　集中托管模型 API Key，查看 Token 消耗，按部门和员工设置月度额度，超额自动限制调用。
 - **知识库与检索**　解析多种文档格式，支持混合检索、重排和原文溯源。
-- **工具与审批**　支持 MCP、SKILL.md 和只读 SQL 接入。执行代码和处理文件时使用隔离沙箱。
+- **工具与审批**　支持 MCP、SKILL.md 和只读 SQL 接入，可配置执行前审批，代码和文件处理在隔离沙箱中运行。
 - **办公平台接入**　同一个后台接入飞书、钉钉、企业微信和 Web。
 
 ### Tech Stack
