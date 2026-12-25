@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="48" viewBox="0 0 390 48" role="img">
-<title>41 个 PR 已合并 · 39 个项目</title>
+<title>50 个 PR 已合并 · 48 个项目</title>
 <g transform="translate(0 0)">
 <rect x=".5" y=".5" width="389" height="47" rx="9" fill="#0d1117" stroke="#30363d"/>
 <g transform="translate(14 15) scale(0.7500)" stroke="#bc9cff" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 8v8M6 8c0 4 4 9 9 9"/></g>
-<text x="40" y="29" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="650" fill="#f0f6fc">41 个 PR 已合并<tspan font-size="14" font-weight="400" fill="#a7b2c0">  ·  39 个项目</tspan></text>
+<text x="40" y="29" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="650" fill="#f0f6fc">50 个 PR 已合并<tspan font-size="14" font-weight="400" fill="#a7b2c0">  ·  48 个项目</tspan></text>
 <text x="358" y="28.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="500" fill="#a7b2c0">查看全部</text>
 <g transform="translate(362 17) scale(0.5833)" stroke="#a7b2c0" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></g>
 </g></svg>
